@@ -4,6 +4,10 @@
 
 Turn a brief into a portable workspace for a team of AI agents. Start with a lead, a maker and a reviewer, or try a small creative studio or a ten-role film crew. Each role gets its own instructions, handoff notes and skills. You decide which sessions to open.
 
+## Read a complete example
+
+[The umbrella](examples/umbrella/README.md) follows a human producer and three agents from a brief to a reviewed six-shot storyboard. Try the first cut before reading the review. See how changing just five seconds resolves the story. The example is bilingual and needs no installation.
+
 ## First workspace
 
 Use Python 3.10+ and Git on Linux or macOS. The generator uses the Python standard library and downloads pinned public Git revisions. It needs no model key or paid service.

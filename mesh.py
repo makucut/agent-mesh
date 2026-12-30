@@ -101,6 +101,8 @@ def init(root, team, brief, cache, client):
             root.mkdir(mode=0o700)
             (root / "licenses").mkdir()
             (root / "work").mkdir()
+            # Preserve the empty deliverables directory across a Git round trip.
+            (root / "work" / ".gitkeep").touch()
             for repo in repos:
                 shutil.copyfile(sources / repo / "LICENSE", root / "licenses" / (repo + ".txt"))
             write(root / "BRIEF.md", brief or BRIEFS[team])
@@ -153,6 +155,8 @@ def verify(root):
     if client not in CLIENTS or data["template"] not in TEAMS:
         raise SystemExit("Unrecognized template or client")
     roles = TEAMS[data["template"]]
+    if not (root / "work").is_dir():
+        raise SystemExit("Missing work/ directory. Check your original deliverables before continuing.")
     expected = ["BRIEF.md", "AGENTS.md"]
     if data["template"] == "film":
         expected.append("REVIEW.md")

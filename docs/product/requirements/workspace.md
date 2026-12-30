@@ -13,3 +13,7 @@ A person with a Linux VPS and an agent client wants to assemble a small team for
 ## Full film team extension
 
 REQ-6 / AC-6 Keep the small studio example. Add a film team with a human producer outside the ten agent roles. Include only public skills. Verify that the critic receives a separate brief and that the generator requires no production assets or credentials.
+
+## Worked example
+
+REQ-7 / AC-7 A reader without an account can follow a fictional film brief through a first cut, a separate review, a focused revision and a human decision. Supply prompts and tangible outputs, and distinguish this file-based exercise from AC-5. Verification must detect a missing work directory and leave existing handoffs and deliverables intact after relocation.
