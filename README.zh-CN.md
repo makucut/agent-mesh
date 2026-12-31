@@ -55,6 +55,10 @@ python3 mesh.py verify ~/film-team
 
 1. 按 [AO 安装说明](https://github.com/makucut/agent-ops/blob/main/INSTALL.md) 选择独立权威端或已有客户端。每个参与者先完整阅读本目录的 agent-ops 技能。只读执行 `ao role list --compact` 验证连接。示例名与已有路由冲突时先解决重名问题，声明会替换当前联系人。
 2. 获得授权后由各真实会话按协议声明。按 [首次协作](https://github.com/makucut/agent-ops/blob/main/FIRST_RUN.md) 用一张测试单走完认领、制作、提交证据与复核。重新打开客户端后用 `ao task show <id> --detail` 读回最新状态。目录交接仅记录背景和证据位置。
-3. 安装 [Agent Health](https://github.com/makucut/agent-health) 后，在**生成的团队根目录**运行 `ah --registry workspace.json --json skills`。公开源码 f64995f 已在干净 Linux 环境验证。AH 也会读取现有路由和 AO 角色，个人环境的总数可能更大。要单独核对一个角色，在命令末尾追加 `--role director` 等选项。
+3. 安装 [Agent Health](https://github.com/makucut/agent-health) 后，在**生成的团队根目录**运行 `ah --registry workspace.json --json skills`。此命令用于盘点。AH 也会读取现有路由和 AO 角色，个人环境的总数可能更大。要单独核对一个角色，在命令末尾追加 `--role director` 等选项。
+
+## 长期维护团队
+
+Mesh 生成目录时复制固定版本的公开技能，workspace.json 用于盘点。若要共用私有技能并按角色恢复软链接，请在新目录按 [AH 0.2.1 双私仓指南](https://github.com/makucut/agent-health/blob/main/docs/team-setup.md) 建立索引，选择保留的角色并审阅迁移的说明。AH restore 需要自己的索引和已备好的来源，不会把 Mesh 副本自动转换成软链接，也不会替换已有目录。指南使用 .agents/skills，Claude 模板使用 .claude/skills。
 
 [验收范围](docs/product/requirements/workspace.md) · [脚手架测试](tests/smoke.py)。真实多客户端交接仍待独立测试。

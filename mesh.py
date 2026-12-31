@@ -9,8 +9,8 @@ import subprocess
 import tempfile
 
 SOURCES = {
-    "agent-ops": "ba17575521090fca39354376b898caa508000f3c",
-    "skills": "6fefcf72a494b9682302c03cebe53dbd6ec844d0",
+    "agent-ops": "1da0444a55c760dc95f082e5af4566fe6b7fbb8b",
+    "skills": "9ce085f2ba732f38548018acf56b9e78521e1fcd",
 }
 CLIENTS = {"codex": ".agents", "opencode": ".agents", "claude": ".claude"}
 TEAMS = {

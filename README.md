@@ -54,6 +54,10 @@ Use a new destination under an existing parent. Existing paths are left untouche
 2. Try [one real handoff](https://github.com/makucut/agent-ops/blob/main/FIRST_RUN.md) on a test board. Reopen the task in a fresh client and check its latest state. The board owns live task state.
 3. With [Agent Health](https://github.com/makucut/agent-health) installed, run `ah --registry workspace.json --json skills` from the generated root. It can also include roles from existing routes and the configured AO authority. A directory inventory does not prove a skill was invoked.
 
+## Keep a team across machines
+
+Mesh copies pinned public skills into a new workspace. Its workspace.json supports inventory. For shared private skills and role links, use the [AH 0.2.1 two-repository guide](https://github.com/makucut/agent-health/blob/main/docs/team-setup.md) in a separate root. Map the roles you want to keep and review their instructions before copying them. AH restore expects its own index and prepared sources. It does not convert Mesh copies or replace existing directories. The guide targets .agents/skills, while the Claude template uses .claude/skills.
+
 ## Development
 
 Run `python3 tests/smoke.py` or `python3 tests/smoke.py /path/to/clones`. Tests create disposable workspaces and exercise relocation, missing files and overwrite protection. They do not exercise live agent sessions. See [acceptance criteria](docs/product/requirements/workspace.md).
