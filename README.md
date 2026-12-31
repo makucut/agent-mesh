@@ -1,4 +1,4 @@
-# Agent Mesh Starter
+# Agent Mesh
 
 [简体中文](README.zh-CN.md) · [MIT license](LICENSE)
 
@@ -13,8 +13,8 @@ Turn a brief into a portable workspace for a team of AI agents. Start with a lea
 Use Python 3.10+ and Git on Linux or macOS. The generator uses the Python standard library and downloads pinned public Git revisions. It needs no model key or paid service.
 
 ```sh
-git clone https://github.com/makucut/agent-mesh-starter.git
-cd agent-mesh-starter
+git clone https://github.com/makucut/agent-mesh.git
+cd agent-mesh
 python3 mesh.py init ../field-team --brief "Plan a weekend book fair. Include a rain plan and a volunteer checklist."
 python3 mesh.py verify ../field-team
 ```

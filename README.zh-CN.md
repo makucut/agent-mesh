@@ -1,4 +1,4 @@
-# Agent Mesh Starter
+# Agent Mesh
 
 [English](README.md) · [MIT 许可证](LICENSE)
 
@@ -13,8 +13,8 @@
 在本仓根目录运行。需要 Python 3.10+、Git、可访问公开 GitHub 仓库的网络，以及你选择的 Agent 客户端。生成器只使用 Python 标准库。目标父目录应已存在。
 
 ```bash
-git clone https://github.com/makucut/agent-mesh-starter.git
-cd agent-mesh-starter
+git clone https://github.com/makucut/agent-mesh.git
+cd agent-mesh
 python3 mesh.py init ~/field-team --brief "为社区图书馆设计一次周末活动，交付流程、人员分工和雨天预案"
 python3 mesh.py verify ~/field-team
 cd ~/field-team/roles/lead
